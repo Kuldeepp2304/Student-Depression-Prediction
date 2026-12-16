@@ -1,0 +1,246 @@
+{
+  "best_model": "HistGradientBoosting",
+  "dataset_rows": 4464,
+  "train_rows": 3571,
+  "test_rows": 893,
+  "positive_rate": 0.269,
+  "numeric_features": [
+    "Age",
+    "Current_semester",
+    "CGPA",
+    "Cost_without_study"
+  ],
+  "categorical_features": [
+    "Gender",
+    "Family_background",
+    "Relationship_status",
+    "Marital_status",
+    "Living_style",
+    "friend_circle",
+    "Health_condition",
+    "Home_division"
+  ],
+  "categorical_options": {
+    "Gender": [
+      "Female",
+      "Male"
+    ],
+    "Family_background": [
+      "Lower Middle class",
+      "Middle class",
+      "Rich class"
+    ],
+    "Relationship_status": [
+      "Complicated",
+      "In a Relationship",
+      "Single"
+    ],
+    "Marital_status": [
+      "Married",
+      "Separated",
+      "Unmarried"
+    ],
+    "Living_style": [
+      "Bachelor",
+      "Family"
+    ],
+    "friend_circle": [
+      "No",
+      "Yes"
+    ],
+    "Health_condition": [
+      "Abnormal",
+      "Critical",
+      "Good",
+      "Normal"
+    ],
+    "Home_division": [
+      "Barisal",
+      "Chittagong",
+      "Dhaka",
+      "Khulna",
+      "Mymensingh",
+      "Rajshahi",
+      "Rangpur",
+      "Sylhet"
+    ]
+  },
+  "numeric_bounds": {
+    "Age": {
+      "min": 17.0,
+      "max": 28.0,
+      "median": 23.0,
+      "mean": 22.62
+    },
+    "Current_semester": {
+      "min": 0.0,
+      "max": 13.0,
+      "median": 5.0,
+      "mean": 5.4
+    },
+    "CGPA": {
+      "min": 2.25,
+      "max": 4.0,
+      "median": 3.49,
+      "mean": 3.41
+    },
+    "Cost_without_study": {
+      "min": 0.0,
+      "max": 32000.0,
+      "median": 9500.0,
+      "mean": 11242.98
+    }
+  },
+  "model_comparison": [
+    {
+      "model": "HistGradientBoosting",
+      "accuracy": 0.9966,
+      "precision": 1.0,
+      "recall": 0.9875,
+      "f1_score": 0.9937,
+      "roc_auc": 0.9996,
+      "cv_roc_auc_mean": 0.9989,
+      "cv_roc_auc_std": 0.0007,
+      "confusion_matrix": [
+        [
+          653,
+          0
+        ],
+        [
+          3,
+          237
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.991,
+      "precision": 0.9957,
+      "recall": 0.9708,
+      "f1_score": 0.9831,
+      "roc_auc": 0.9991,
+      "cv_roc_auc_mean": 0.999,
+      "cv_roc_auc_std": 0.0002,
+      "confusion_matrix": [
+        [
+          652,
+          1
+        ],
+        [
+          7,
+          233
+        ]
+      ]
+    },
+    {
+      "model": "Gradient Boosting",
+      "accuracy": 0.9933,
+      "precision": 1.0,
+      "recall": 0.975,
+      "f1_score": 0.9873,
+      "roc_auc": 0.9986,
+      "cv_roc_auc_mean": 0.9986,
+      "cv_roc_auc_std": 0.0007,
+      "confusion_matrix": [
+        [
+          653,
+          0
+        ],
+        [
+          6,
+          234
+        ]
+      ]
+    },
+    {
+      "model": "Extra Trees",
+      "accuracy": 0.9866,
+      "precision": 0.9831,
+      "recall": 0.9667,
+      "f1_score": 0.9748,
+      "roc_auc": 0.9984,
+      "cv_roc_auc_mean": 0.9979,
+      "cv_roc_auc_std": 0.0003,
+      "confusion_matrix": [
+        [
+          649,
+          4
+        ],
+        [
+          8,
+          232
+        ]
+      ]
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9686,
+      "precision": 0.9274,
+      "recall": 0.9583,
+      "f1_score": 0.9426,
+      "roc_auc": 0.9933,
+      "cv_roc_auc_mean": 0.9914,
+      "cv_roc_auc_std": 0.0024,
+      "confusion_matrix": [
+        [
+          635,
+          18
+        ],
+        [
+          10,
+          230
+        ]
+      ]
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "Health_condition",
+      "importance": 0.4187
+    },
+    {
+      "feature": "Relationship_status",
+      "importance": 0.054
+    },
+    {
+      "feature": "CGPA",
+      "importance": 0.0115
+    },
+    {
+      "feature": "Marital_status",
+      "importance": 0.0109
+    },
+    {
+      "feature": "friend_circle",
+      "importance": 0.006
+    },
+    {
+      "feature": "Family_background",
+      "importance": 0.0051
+    },
+    {
+      "feature": "Current_semester",
+      "importance": 0.0013
+    },
+    {
+      "feature": "Home_division",
+      "importance": 0.0003
+    },
+    {
+      "feature": "Living_style",
+      "importance": 0.0002
+    },
+    {
+      "feature": "Gender",
+      "importance": 0.0001
+    },
+    {
+      "feature": "Age",
+      "importance": 0.0
+    },
+    {
+      "feature": "Cost_without_study",
+      "importance": 0.0
+    }
+  ]
+}
